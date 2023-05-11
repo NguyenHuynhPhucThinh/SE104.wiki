@@ -6,4 +6,4 @@
 - Thầy Đình Nguyễn Anh Dũng <br>
 - Email : dungdna@uit.edu.vn <br>
 ## (Link làm nháp) 
-<a href="https://www.youtube.com/watch?v=xdyoH2uUh3c">CNPM Cuối kì</a> </br>
+<a href="https://docs.google.com/document/d/13Fop2ok2G9jPrlgyCsWKxJnJMFTSJ6Io/edit">CNPM Cuối kì</a> </br>
