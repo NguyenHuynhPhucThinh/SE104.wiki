@@ -1,7 +1,10 @@
 ## Thành viên nhóm : 
-- 21520465 - Nguyễn Huỳnh Phúc Thịnh <br>
-- 21522100 - Tô Duy Nguyên Hoàng <br>
-- 21522257 - Nguyễn Phú Kiệt <br>
+| STT | Họ tên | MSSV | Email | Github |
+| :---: | --- | --- | --- | --- |
+| 1 | Nguyễn Huỳnh Phúc Thịnh | 21520465| 21520465@gm.uit.edu.vn | [NguyenHuynhPhucThinh](https://github.com/NguyenHuynhPhucThinh) |
+| 2 | Tô Duy Nguyên Hoàng | 21522100| 21522100@gm.uit.edu.vn | [Nguyen-Hoang-7](https://github.com/Nguyen-Hoang-7) |
+| 3 | Nguyễn Phú Kiệt | 21522257| 21522257@gm.uit.edu.vn | [UIT-21522257](https://github.com/UIT-21522257) |
+
 ## Giảng viên : 
 - Thầy Đình Nguyễn Anh Dũng <br>
 - Email : dungdna@uit.edu.vn <br>
