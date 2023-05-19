@@ -1,5 +1,5 @@
 ## 5.1 Giao diện người dùng
-## 5.1.1 Trang chủ  
+### 5.1.1 Trang chủ  
 Trang chủ bao gồm: 
 * Thanh tìm kiếm: Tìm kiếm bằng tiếng Việt + tiếng Anh. Tìm kiếm dựa trên tên hoặc năm sản xuất hoặc giá bán.  
 * Hình hiển thị trong danh sách sẽ bao gồm bìa sách, tên sách, tác giả, thể loại sách.  
@@ -17,6 +17,11 @@ Trang chủ bao gồm:
   + Điều chỉnh trang chủ (Dành cho nhân viên và chủ).
   + Điều chỉnh giá cả (Dành cho nhân viên và chủ).
   + Đăng xuất.  
+### 5.1.2 Kết quả tìm kiếm
+- Giao diện của kết quả tìm kiếm sẽ gồm 6 sản phẩm ở mỗi trang, và có thể chuyển qua lại giữa các trang để xem thêm nhiều sản phẩm hơn có liên quan đến kết quả tìm kiếm
+- Một dấu mũi tên có tác dụng quay lại trang chủ.
+- Và Drawer
+
 
 
 
