@@ -16,7 +16,7 @@ Trang chủ bao gồm:
   + Sửa sách (Dành cho nhân viên và chủ).
   + Điều chỉnh trang chủ (Dành cho nhân viên và chủ).
   + Điều chỉnh giá cả (Dành cho nhân viên và chủ).
-  + Đăng xuất.
+  + Đăng xuất.  
 
 
 
